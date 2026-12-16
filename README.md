@@ -68,6 +68,12 @@ Chưa có bài.
 
 [System Design](./articles/system-design/README.md)
 
+## AI Engineering
+
+Xây dựng và đánh giá ứng dụng LLM, từ context engineering và RAG đến agent, độ tin cậy và chi phí vận hành.
+
+[AI Engineering](./articles/ai-engineering/README.md)
+
 ## Thinking in Systems
 
 Đọc *Thinking in Systems* của Donella Meadows: cấu trúc hệ thống, feedback, bẫy, và chỗ can thiệp.
